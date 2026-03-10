@@ -1,0 +1,34 @@
+{
+  "name": "batik-ar-scanner",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.122.0",
+    "@react-three/fiber": "^8.18.0",
+    "clsx": "^2.1.1",
+    "framer-motion": "^11.18.2",
+    "next": "14.2.5",
+    "react": "^18",
+    "react-dom": "^18",
+    "three": "^0.165.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@types/three": "^0.165.0",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.5",
+    "typescript": "^5"
+  },
+  "description": "A production-ready Web AR application that recognizes batik motifs using device camera and displays augmented reality overlays with historical and philosophical information.",
+  "main": "next.config.js",
+  "author": "",
+  "license": "ISC"
+}

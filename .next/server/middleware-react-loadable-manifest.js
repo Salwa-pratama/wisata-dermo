@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"app\\\\page.tsx -> @/components/BatikARApp\":{\"id\":\"app\\\\page.tsx -> @/components/BatikARApp\",\"files\":[\"static/chunks/_app-pages-browser_src_components_BatikARApp_tsx.js\"]}}"
